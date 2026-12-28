@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dumpster Pricing & Size Estimator | Savannah Roll-Off</title>
+<meta name="description" content="Compare roll-off sizes and a rough planning cost range, then request real quotes from local providers.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://savannahrolloff.com/pricing/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Savannah Roll-Off">
+<meta property="og:title" content="Dumpster Pricing & Size Estimator | Savannah Roll-Off">
+<meta property="og:description" content="Compare roll-off sizes and a rough planning cost range, then request real quotes from local providers.">
+<meta property="og:url" content="https://savannahrolloff.com/pricing/">
+<meta name="theme-color" content="#0b1220">
+<meta property="og:image" content="https://savannahrolloff.com/assets/img/hero.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/styles.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are the estimator results a quote?", "acceptedAnswer": {"@type": "Answer", "text": "No. The estimator shows rough planning figures only. Request quotes for real pricing."}}, {"@type": "Question", "name": "How do I choose a dumpster size?", "acceptedAnswer": {"@type": "Answer", "text": "Match the size to debris volume and weight. Roofing and demolition debris are heavier than household cleanout debris."}}, {"@type": "Question", "name": "What is usually included?", "acceptedAnswer": {"@type": "Answer", "text": "Quotes commonly address delivery, pickup, a rental period, and a weight allowance. Ask what happens if the load is overweight."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap nav">
+<a class="brand" href="../" aria-label="Savannah Roll-Off home"><svg class="logo-mark" width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#F59E0B"/><path d="M8 16h24l-2.2 14.5a2 2 0 0 1-2 1.7H12.2a2 2 0 0 1-2-1.7L8 16z" fill="#090E1A"/><path d="M7 16h26" stroke="#090E1A" stroke-width="2.4" stroke-linecap="round"/><path d="M14 20v8M20 20v8M26 20v8" stroke="#F59E0B" stroke-width="1.6" stroke-linecap="round"/></svg><span class="brand-text"><strong>Savannah Roll-Off</strong></span></a>
+<nav class="nav-links" aria-label="Main"><a href="../services/">Services</a><a href="../pricing/" aria-current="page">Pricing</a><a href="../areas/">Areas</a><a href="../request-quote/">Contact</a></nav>
+<a class="btn btn-amber btn-sm nav-cta" href="../request-quote/">Get a Quote</a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-mobile" aria-label="Open menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+</div>
+<nav class="nav-mobile" id="nav-mobile" aria-label="Mobile"><div class="wrap"><a href="../">Home</a><a href="../services/">Services</a><a href="../pricing/" aria-current="page">Pricing</a><a href="../areas/">Areas</a><a href="../request-quote/">Contact</a><a class="btn btn-amber btn-block" href="../request-quote/">Get a Quote</a></div></nav>
+</header>
+<main id="main">
+
+<section class="page-hero has-photo"><img class="hero-bg" src="../assets/img/hero.webp" alt="" width="1280" height="720" decoding="async"><div class="wrap"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../">Home</a> / <span>Pricing &amp; Estimator</span></nav><h1>Dumpster Pricing &amp; Size Estimator</h1><p class="lead">Compare roll-off sizes and a rough planning cost range, then request real quotes from local providers.</p></div></section>
+<section><div class="wrap">
+<div class="callout"><strong>Planning estimates only.</strong> The figures below are illustrative planning ranges generated in your browser. They are not quotes, offers, or guaranteed prices. Ranges are labeled typically because actual costs depend on the provider, site, and scope.</div>
+<div class="estimator" id="estimator" data-kind="rolloff">
+<div class="form-grid">
+
+<div class="field"><label for="est-days">Rental duration (days)</label><input type="range" id="est-days" min="1" max="30" step="1" value="7"><div class="range-row"><span>1 day</span><output id="est-days-out">7 days</output><span>30 days</span></div></div>
+<div class="form-grid two">
+<div class="field"><label for="est-type">Dumpster size</label><select id="est-type"><option value="10">10-yard</option><option value="20" selected>20-yard</option><option value="30">30-yard</option><option value="40">40-yard</option></select></div>
+<div class="field"><label for="est-debris">Debris type</label><select id="est-debris"><option value="cleanout">Household cleanout</option><option value="construction">Construction debris</option><option value="roofing">Roofing debris</option><option value="demo">Demolition debris</option></select></div>
+</div>
+<label class="check"><input type="checkbox" id="est-heavy"> Heavy material such as concrete, dirt, or shingles</label>
+
+</div>
+<div class="est-result" aria-live="polite">
+
+<div style="color:#b9c3d6;font-size:.9rem">Suggested size</div>
+<div id="est-size" style="font-weight:800;font-size:1.15rem">—</div>
+<div style="color:#b9c3d6;font-size:.9rem;margin-top:10px">Typically, a planning cost range for <span id="est-days-label">7 days</span></div>
+<div class="big" id="est-range">—</div>
+<ul><li>Illustrative planning range, not a quote.</li><li>Weight limits, rental length, and debris type change the final price.</li></ul>
+
+<a class="btn btn-amber btn-block" id="est-use" href="../request-quote/">Get Real Quotes for This Project</a>
+</div>
+</div>
+</div></section>
+<section class="alt"><div class="wrap">
+<div class="section-head"><p class="kicker">Pricing factors</p><h2>What drives pricing</h2></div>
+<div class="table-scroll"><table><thead><tr><th>Factor</th><th>Why it matters</th></tr></thead><tbody><tr><td>Container size</td><td>Larger roll-offs generally cost more than smaller ones.</td></tr><tr><td>Rental length</td><td>Extra days beyond the included period may add a daily fee.</td></tr><tr><td>Debris weight</td><td>Heavy material can reach a weight limit before the container looks full.</td></tr><tr><td>Delivery distance</td><td>Distance from the provider yard can affect delivery pricing.</td></tr><tr><td>Prohibited materials</td><td>Some materials need special handling or are not accepted.</td></tr></tbody></table></div>
+</div></section>
+<section><div class="wrap" style="max-width:860px"><div class="section-head"><p class="kicker">FAQ</p><h2>Pricing questions</h2></div><details><summary>Are the estimator results a quote?</summary><p>No. The estimator shows rough planning figures only. Request quotes for real pricing.</p></details><details><summary>How do I choose a dumpster size?</summary><p>Match the size to debris volume and weight. Roofing and demolition debris are heavier than household cleanout debris.</p></details><details><summary>What is usually included?</summary><p>Quotes commonly address delivery, pickup, a rental period, and a weight allowance. Ask what happens if the load is overweight.</p></details></div></section>
+<section><div class="wrap"><div class="cta-band"><div><h2>Want accurate pricing?</h2><p>Send your project details and request quotes from local providers.</p></div><a class="btn btn-dark" href="../request-quote/">Request a Free Quote</a></div></div></section>
+
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="footer-grid">
+<div class="footer-brand"><a class="brand" href="../" aria-label="Savannah Roll-Off home"><svg class="logo-mark" width="38" height="38" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#F59E0B"/><path d="M8 16h24l-2.2 14.5a2 2 0 0 1-2 1.7H12.2a2 2 0 0 1-2-1.7L8 16z" fill="#090E1A"/><path d="M7 16h26" stroke="#090E1A" stroke-width="2.4" stroke-linecap="round"/><path d="M14 20v8M20 20v8M26 20v8" stroke="#F59E0B" stroke-width="1.6" stroke-linecap="round"/></svg><span class="brand-text"><strong>Savannah Roll-Off</strong></span></a><p>Savannah Roll-Off connects homeowners and contractors with local roll-off providers across Savannah, Pooler, Richmond Hill, Garden City, and Chatham County, GA.</p><a class="footer-mail" href="mailto:quotes@savannahrolloff.com"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="2"/><path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> quotes@savannahrolloff.com</a></div>
+<div><h3>Services</h3><ul><li><a href="../services/10-yard-dumpster-rental/">10-Yard Dumpster Rental</a></li><li><a href="../services/20-yard-dumpster-rental/">20-Yard Dumpster Rental</a></li><li><a href="../services/30-yard-dumpster-rental/">30-Yard Dumpster Rental</a></li><li><a href="../services/40-yard-dumpster-rental/">40-Yard Dumpster Rental</a></li></ul></div>
+<div><h3>Service areas</h3><ul><li>Savannah</li><li>Pooler</li><li>Richmond Hill</li><li>Garden City</li><li>Chatham County</li></ul></div>
+<div><h3>Plan your project</h3><ul><li><a href="../pricing/">Pricing &amp; cost estimator</a></li><li><a href="../request-quote/">Request a free quote</a></li><li><a href="../services/">All services</a></li></ul></div>
+</div>
+<div class="footer-bottom"><p>© 2026 Savannah Roll-Off. All rights reserved.</p><p class="disclaimer">Savannah Roll-Off is a quote-request service. Dumpster rentals are provided by independent local haulers. Estimates on this site are for planning only and are not quotes.</p></div>
+</div></footer>
+<script src="../assets/app.js?v=1" defer></script>
+</body>
+</html>
